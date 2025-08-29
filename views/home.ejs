@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>restaurant.name</title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+   <h1>Welcome to the <%=restaurant.name%> page!</h1>
+   <p><strong>Located at </strong><%=restaurant.address%></h3>
+   <p><strong>Phone number: </strong><%=restaurant.phone%></h3>
+    
+  <% if (restaurant.isOpen) { %>
+    <p style="color: green;">Yes we are open!</p>
+  <% } else { %>
+    <p style="color: red;">Sorry, we are closed.</p>
+  <% } %>
+
+</body>
+</html>
